@@ -1,8 +1,16 @@
-# Olá, sou o Pablo Gomes 👋
+<h1 align="center">Pablo Gomes</h1>
+<p align="center"><strong>Desenvolvedor de sistemas · Ceará, Brasil</strong></p>
+<p align="center"><a href="https://www.linkedin.com/in/pablo-gomes-8b5aa9292/">LinkedIn</a> &nbsp; · &nbsp; <a href="https://analises-clinicas-tan.vercel.app">Demonstração do sistema clínico</a></p>
 
-**Desenvolvedor back-end júnior** · Ceará, Brasil · Disponível para trabalho remoto
+```python
+perfil = {
+    "área": "Desenvolvimento de aplicações e suporte a sistemas",
+    "linguagens": ["Java", "Python", "JavaScript", "SQL"],
+    "disponibilidade": "Trabalho remoto"
+}
+```
 
-Sou formado em Análise e Desenvolvimento de Sistemas pela Unifor. Desenvolvo aplicações web e móveis e tenho experiência com suporte técnico. Hoje, no IFCE em Sobral, desenvolvo um aplicativo para uma pesquisa sobre a qualidade de filés de tilápia.
+Sou formado em Análise e Desenvolvimento de Sistemas pela Unifor. No IFCE em Sobral, desenvolvo um aplicativo para apoiar a avaliação da qualidade de filés de tilápia em um projeto de pesquisa.
 
 ## Projetos em destaque
 
@@ -12,10 +20,9 @@ Sou formado em Análise e Desenvolvimento de Sistemas pela Unifor. Desenvolvo ap
 | [Sistema IFCE](https://github.com/p4b10z/atividade-final-pw3) | Interface web para autenticação e gestão de usuários, produtos e categorias. | React, JavaScript, Vite |
 | [Conversor de unidades](https://github.com/p4b10z/App_Conversor_De_Unidades) | Aplicativo Android para converter unidades de medida. | Java, Android |
 
-## Ferramentas que utilizo
+## Tecnologias
 
-**Back-end**　Java · Spring Boot · Python · Flask · Node.js  
-**Interface**　React · JavaScript · HTML · CSS  
-**Dados e testes**　SQL · MySQL · SQLite · Cypress
-
-[Ver o sistema de análises clínicas](https://analises-clinicas-tan.vercel.app)　·　[Conversar comigo no LinkedIn](https://www.linkedin.com/in/pablo-gomes-8b5aa9292/)
+**Desenvolvimento de serviços**　Spring Boot · Flask · Node.js  
+**Interfaces**　React · HTML · CSS  
+**Bancos de dados**　MySQL · SQLite  
+**Testes e versionamento**　Cypress · Git
